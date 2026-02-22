@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+dist
+build
+
+# Test results
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+.DS_Store
+*.iml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright browsers (if you want to include them in git, remove this)
+/ms-playwright
